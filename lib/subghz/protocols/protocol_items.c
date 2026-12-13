@@ -68,6 +68,7 @@ const SubGhzProtocol* const subghz_protocol_registry_items[] = {
     &subghz_protocol_fiat_v1,
     &subghz_protocol_ford_v0,
     &subghz_protocol_ford_v1,
+    &subghz_protocol_ford_v1_jlr_v2,
     &subghz_protocol_ford_v2,
     &subghz_protocol_ford_v3,
     &subghz_protocol_ford_old,

@@ -67,6 +67,7 @@
 #include "fiat_v1.h"
 #include "ford_v0.h"
 #include "ford_v1.h"
+#include "ford_v1_jlr_v2.h"
 #include "ford_v2.h"
 #include "ford_v3.h"
 #include "ford_old.h"

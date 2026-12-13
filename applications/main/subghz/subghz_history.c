@@ -375,7 +375,10 @@ static void subghz_history_format_item_string(
             }
         }
 
-        if(have_counter) {
+        if(have_counter && !strcmp(furi_string_get_cstr(protocol), "JLR V2")) {
+            uint32_t lin = (counter >> 4) * 8U + (7U - ((counter & 0xFU) >> 1));
+            furi_string_printf(output, "JLR V2 - %06lX", lin);
+        } else if(have_counter) {
             furi_string_printf(output, "%s - %lX", furi_string_get_cstr(protocol), counter);
         } else {
             furi_string_set(output, protocol);
