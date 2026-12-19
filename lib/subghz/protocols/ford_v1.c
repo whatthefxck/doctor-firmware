@@ -3,8 +3,6 @@
 #include "ford_v1.h"
 #include <string.h>
 
-//
-
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wunused-function"
 
