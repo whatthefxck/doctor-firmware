@@ -6,6 +6,9 @@
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wunused-function"
 
+/****
+****/
+
 static size_t
     ford_v1_emit_merge(LevelDuration* up, size_t i, size_t cap, bool level, uint32_t us) {
     if(i > 0 && level_duration_get_level(up[i - 1]) == level) {
